@@ -1,0 +1,222 @@
+[
+    {
+        "id": 401,
+        "brand_name": "boAt",
+        "model_name": "Rockerz 430",
+        "image_url": "http://localhost:5000/images/gadget_1732137156289.jpg",
+        "connectivity": "Bluetooth v5.4 connectivity",
+        "battery": "40 hours of Playtime, Type-C interface for charging",
+        "features": "40 mm high-performance drivers, 40 ms Low Latency BEAST Mode",
+        "Quick_access_controls": "Answer or reject calls, manage the audio playback, activate the dedicated gaming mode, Activate Google Voice Assistant or Siri",
+        "additional_info": "Voice Cancellation available"
+    },
+    {
+        "id": 402,
+        "brand_name": "boAt",
+        "model_name": "Rockerz 330",
+        "image_url": "http://localhost:5000/images/gadget_1732137166794.jpg",
+        "connectivity": "Bluetooth v5.0",
+        "battery": "30 hours of playtime, 10 minutes charge for 10 hours of playback (Fast Charge)",
+        "features": "Magnetic earbuds, IPX5 water resistance, Dual pairing support, 10mm drivers",
+        "Quick_access_controls": "Control music, calls, activate voice assistant with buttons, Quick Charge feature",
+        "additional_info": "Ergonomic design for comfort, tangle-free flat cable, Available in multiple colors"
+    },
+    {
+        "id": 403,
+        "brand_name": "boAt",
+        "model_name": "Airdopes 621",
+        "image_url": "http://localhost:5000/images/gadget_1732137189475.jpg",
+        "connectivity": "Bluetooth v5.0",
+        "battery": "6 hours of playtime, 150 hours with charging case",
+        "features": "IPX7 water resistance, 6mm drivers, touch controls, low latency mode for gaming",
+        "Quick_access_controls": "Play/pause music, accept/reject calls, voice assistant activation",
+        "additional_info": "Compact design, secure fit, Noise isolation, Fast charging feature"
+    },
+    {
+        "id": 404,
+        "brand_name": "boAt",
+        "model_name": "Nirvana 751 ANC",
+        "image_url": "http://localhost:5000/images/gadget_1732137200660.jpg",
+        "connectivity": "Bluetooth v5.0 and AUX connectivity",
+        "battery": "65 hours of playtime (50 hours with ANC on), 10 minutes charge for 10 hours playback",
+        "features": "Active Noise Cancellation (up to 33dB), 40mm drivers for immersive sound, Ambient Sound Mode",
+        "Quick_access_controls": "Control ANC, music, volume, and calls with multi-functional buttons, Voice assistant support",
+        "additional_info": "Over-ear design with plush ear cushions, USB Type-C charging, Compatible with all major devices"
+    },
+    {
+        "id": 405,
+        "brand_name": "boAt",
+        "model_name": "Rockerz 550",
+        "image_url": "http://localhost:5000/images/gadget_1732137215507.jpg",
+        "connectivity": "Bluetooth v5.0 and AUX connectivity",
+        "battery": "20 hours of playtime, Type-C charging interface",
+        "features": "50mm dynamic drivers, Passive Noise Isolation, Over-ear design for comfort",
+        "Quick_access_controls": "Control music playback, manage calls, activate voice assistant with easy-to-use buttons",
+        "additional_info": "Ergonomic design, Lightweight and durable, Compatible with Android and iOS devices"
+    },                
+    {
+        "id": 411,
+        "brand_name": "Samsung",
+        "model_name": "Galaxy Buds2 Pro",
+        "image_url": "http://localhost:5000/images/gadget_1732137355197.jpg",
+        "connectivity": "Bluetooth 5.3",
+        "battery": "5 hours of playtime (ANC on), 18 hours with charging case",
+        "features": "Active Noise Cancellation (ANC), 360 Audio, IPX7 water resistance, Dual drivers for enhanced sound",
+        "Quick_access_controls": "Touch controls for play/pause, volume adjustment, skip tracks, switch noise cancellation modes",
+        "additional_info": "Voice Detection, Customizable touch controls, Comfortable fit, Auto-pairing with Samsung devices"
+    },
+    {
+        "id": 412,
+        "brand_name": "Samsung",
+        "model_name": "AKG Y500",
+        "image_url": "http://localhost:5000/images/gadget_1732137365894.jpg",
+        "connectivity": "Bluetooth 4.2 with Multi-Device Pairing",
+        "battery": "33 hours of playtime, 5 minutes quick charge for 1 hour of playback",
+        "features": "Ambient Aware Technology, Auto Play/Pause when headphones are removed, 40mm drivers for premium sound",
+        "Quick_access_controls": "Control music, volume, and calls with on-ear buttons, Activate Ambient Aware mode",
+        "additional_info": "Lightweight on-ear design, Memory foam cushions for comfort, Aluminum highlights for durability"
+    },
+    {
+        "id": 413,
+        "brand_name": "Samsung",
+        "model_name": "Galaxy Buds Pro",
+        "image_url": "http://localhost:5000/images/gadget_1732137400406.jpg",
+        "connectivity": "Bluetooth 5.0",
+        "battery": "5 hours of playtime (ANC on), 18 hours with charging case",
+        "features": "Active Noise Cancellation (ANC), 2-way speakers, IPX7 water resistance, 3 microphones for clear calls",
+        "Quick_access_controls": "Touch and swipe controls for music, calls, and noise cancellation settings",
+        "additional_info": "Ambient Mode, Auto-switch between Samsung devices, Comfortable and secure fit"
+    },
+    {
+        "id": 414,
+        "brand_name": "Samsung",
+        "model_name": "Galaxy Buds 2",
+        "image_url": "http://localhost:5000/images/gadget_1732137417687.jpg",
+        "connectivity": "Bluetooth 5.2",
+        "battery": "5 hours of playtime (ANC on), 20 hours with charging case",
+        "features": "Active Noise Cancellation (ANC), Ambient Sound Mode, Dual microphones, Customizable touch controls",
+        "Quick_access_controls": "Tap controls for music and calls, Adjust ANC level via mobile app",
+        "additional_info": "IPX7 water resistance, Lightweight design, Supports wireless charging"
+    },
+    {
+        "id": 415,
+        "brand_name": "Samsung",
+        "model_name": "Galaxy Buds Pro 2",
+        "image_url": "http://localhost:5000/images/gadget_1732137430620.jpg",
+        "connectivity": "Bluetooth 5.3",
+        "battery": "5 hours of playtime (ANC on), 18 hours with charging case",
+        "features": "Active Noise Cancellation (ANC), 24-bit audio, 360 Audio, Enhanced microphone performance",
+        "Quick_access_controls": "Touch and gesture controls for volume, track skip, noise mode, voice assistant activation",
+        "additional_info": "Voice Detection, IPX7 water resistance, Premium sound experience with improved bass"
+    },
+    {
+        "id": 421,
+        "brand_name": "Noise",
+        "model_name": "Air Buds Pro 2",
+        "image_url": "http://localhost:5000/images/gadget_1732137636958.jpg",
+        "connectivity": "Bluetooth v5.3",
+        "battery": "7 hours of playtime on a single charge, 35 hours total with charging case",
+        "features": "Active Noise Cancellation (ANC up to 40dB), Transparency Mode, 11mm drivers for immersive sound",
+        "Quick_access_controls": "Touch controls for play/pause, skip tracks, call management, and voice assistant",
+        "additional_info": "IPX5 water resistance, USB Type-C charging, Lightweight and ergonomic fit"
+    },
+    {
+        "id": 422,
+        "brand_name": "Noise",
+        "model_name": "Buds VS204",
+        "image_url": "http://localhost:5000/images/gadget_1732137655721.jpg",
+        "connectivity": "Bluetooth v5.3",
+        "battery": "10 hours of playtime on a single charge, 50 hours total with charging case",
+        "features": "10mm dynamic drivers, Hyper Sync technology for instant pairing, Environmental Noise Cancellation (ENC)",
+        "Quick_access_controls": "Touch controls for music, calls, and voice assistant activation",
+        "additional_info": "IPX4 water resistance, Fast charging support, Compact and portable design"
+    },
+    {
+        "id": 423,
+        "brand_name": "Noise",
+        "model_name": "Buds X",
+        "image_url": "http://localhost:5000/images/gadget_1732137681651.jpg",
+        "connectivity": "Bluetooth v5.2",
+        "battery": "6 hours of playtime on a single charge, 30 hours with charging case",
+        "features": "Hybrid Active Noise Cancellation (ANC), 12mm drivers for deep bass, Transparency Mode",
+        "Quick_access_controls": "Tap controls for play/pause, switch modes, and calls",
+        "additional_info": "IPX5 water resistance, Low latency mode for gaming, Supports USB-C charging"
+    },
+    {
+        "id": 424,
+        "brand_name": "Noise",
+        "model_name": "Defy",
+        "image_url": "http://localhost:5000/images/gadget_1732137696762.jpg",
+        "connectivity": "Bluetooth v5.0 and AUX connectivity",
+        "battery": "30 hours of playtime, Type-C fast charging",
+        "features": "40mm drivers for powerful bass, Passive Noise Isolation, Foldable design for portability",
+        "Quick_access_controls": "Buttons for music playback, call management, and voice assistant",
+        "additional_info": "Soft memory foam ear cups, Lightweight build, Compatible with Android and iOS devices"
+    },
+    {
+        "id": 425,
+        "brand_name": "Noise",
+        "model_name": "Two",
+        "image_url": "http://localhost:5000/images/gadget_1732137712094.jpg",
+        "connectivity": "Bluetooth v5.3 and AUX support",
+        "battery": "50 hours of playtime, 10 minutes quick charge for 8 hours",
+        "features": "Hybrid Active Noise Cancellation (ANC), Ambient Mode, 40mm dynamic drivers",
+        "Quick_access_controls": "Multi-function buttons for ANC, music, calls, and voice assistant",
+        "additional_info": "Over-ear design for comfort, Adjustable headband, USB-C charging"
+    },
+    {
+        "id": 431,
+        "brand_name": "Apple",
+        "model_name": "AirPods Pro (2nd Generation)",
+        "image_url": "http://localhost:5000/images/gadget_1732137851412.jpg",
+        "connectivity": "Bluetooth 5.3 with H2 chip for improved performance",
+        "battery": "6 hours of playtime on a single charge, 30 hours total with MagSafe charging case",
+        "features": "Active Noise Cancellation (ANC), Adaptive Transparency, Spatial Audio with dynamic head tracking",
+        "Quick_access_controls": "Force sensor for play/pause, skip tracks, answer calls, and adjust volume with swipe gestures",
+        "additional_info": "IPX4 sweat and water resistance, Personalized fit with silicone tips, Precision Finding for case with Find My app"
+    },
+    {
+        "id": 432,
+        "brand_name": "Apple",
+        "model_name": "AirPods (3rd Generation)",
+        "image_url": "http://localhost:5000/images/gadget_1732137870995.jpg",
+        "connectivity": "Bluetooth 5.0 with H1 chip for faster pairing and connectivity",
+        "battery": "6 hours of playtime on a single charge, 30 hours total with MagSafe charging case",
+        "features": "Adaptive EQ, Spatial Audio with head tracking, Sweat and water resistance (IPX4)",
+        "Quick_access_controls": "Force sensor for music, calls, and Siri activation",
+        "additional_info": "Open-ear design, Automatic switching between Apple devices, Find My network compatibility"
+    },
+    {
+        "id": 433,
+        "brand_name": "Apple",
+        "model_name": "AirPods (2nd Generation)",
+        "image_url": "http://localhost:5000/images/gadget_1732137877992.jpg",
+        "connectivity": "Bluetooth 5.0 with H1 chip for fast pairing",
+        "battery": "5 hours of playtime on a single charge, 24 hours total with charging case",
+        "features": "Automatic device switching, Audio sharing between two AirPods, Access to Siri with voice commands",
+        "Quick_access_controls": "Tap controls for play/pause, skip tracks, and answer calls",
+        "additional_info": "Lightweight design, Compatible with all Apple devices, Charging case supports Lightning cable"
+    },
+    {
+        "id": 434,
+        "brand_name": "Apple",
+        "model_name": "AirPods Max",
+        "image_url": "http://localhost:5000/images/gadget_1732137900596.jpg",
+        "connectivity": "Bluetooth 5.0 with Apple-designed H1 chip in each ear cup",
+        "battery": "20 hours of listening time with ANC and Spatial Audio enabled",
+        "features": "Active Noise Cancellation (ANC), Transparency Mode, Spatial Audio with dynamic head tracking, 40mm custom drivers",
+        "Quick_access_controls": "Digital Crown for volume, playback, and Siri activation, Noise control button to switch modes",
+        "additional_info": "Memory foam ear cushions, Stainless steel and mesh canopy design, Comes with Smart Case for power saving"
+    },
+    {
+        "id": 435,
+        "brand_name": "Beats",
+        "model_name": "Solo Pro",
+        "image_url": "http://localhost:5000/images/gadget_1732137961411.jpg",
+        "connectivity": "Bluetooth with Apple H1 chip for seamless pairing",
+        "battery": "22 hours of listening time with ANC, 40 hours without ANC, Fast Fuel charging provides 3 hours playback in 10 minutes",
+        "features": "Active Noise Cancelling (ANC), Transparency Mode, Advanced acoustic platform for balanced sound",
+        "Quick_access_controls": "On-ear controls for playback, calls, and voice assistant activation",
+        "additional_info": "Foldable and lightweight design, Comfortable ear cushions, Automatically powers on/off when unfolded/folded"
+    }                                        
+]
